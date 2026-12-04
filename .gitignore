@@ -1,0 +1,37 @@
+# Original IDE workspaces and generated tool output
+/.tcl-lsp/
+/_ppt_review_tmp/
+/project_1/
+/SD_write/
+/workspace/
+
+# Local experiment logs and register dumps
+/log.txt
+/*_init*.txt
+/original_init.txt
+
+# FPGA build artifacts
+*.bit
+*.elf
+*.xsa
+*.dcp
+*.ltx
+*.jou
+*.log
+*.wdb
+*.pb
+*.rpt
+*.vdi
+*.obj
+*.o
+*.d
+
+# Editor and tool caches
+.cache/
+.Xil/
+*.cache/
+*.runs/
+*.gen/
+ip_user_files/
+build/
+export/

@@ -13,9 +13,9 @@ PS 端應用程式 `zynq_dram_test` 執行於 Zynq Cortex-A9 standalone 環境�
 
 ## 系統接線圖
 
-<!-- 將接線圖放在此處；圖片可放於 PS/images/，並在此加入圖片連結。 -->
+<img width="1221" height="492" alt="image" src="https://github.com/user-attachments/assets/2c3576b8-d71d-4607-95b5-c85aec201949" />
 
-（接線圖放置區）
+
 
 ## 原始碼與設定
 
